@@ -11,4 +11,4 @@ const IncidentSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-module.exports = IncidentSchema;
+module.exports = mongoose.model('Incident', IncidentSchema);

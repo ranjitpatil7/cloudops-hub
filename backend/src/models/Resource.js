@@ -11,4 +11,4 @@ const ResourceSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-module.exports = ResourceSchema;
+module.exports = mongoose.model('Resource', ResourceSchema);
