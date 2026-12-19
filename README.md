@@ -101,14 +101,30 @@ npm run dev
 Open `http://localhost:5173` in your browser.
 
 ## Screenshots
-- `screenshots/01-codezero-plan.png` — Initial architecture plan
-- `screenshots/02-backend-files.png` — Backend setup
-- `screenshots/03-terminal-connected.png` — MongoDB Atlas connection verified
-- `screenshots/04-health-endpoint.png` — Health endpoint check
-- `screenshots/05-task2-api-verified.png` — CRUD API & `400 Bad Request` error handling check
-- `screenshots/06-frontend-dashboard.png` — Live Dashboard with summary cards and recent incidents
-- `screenshots/07-frontend-resources.png` — Resources table with filters and CRUD actions
-- `screenshots/08-frontend-incidents.png` — Incidents table linked to cloud resources
+
+### Initial architecture plan
+![Initial architecture plan](screenshots/01-codezero-plan.png)
+
+### Backend setup
+![Backend setup](screenshots/02-backend-files.png)
+
+### MongoDB Atlas connection verified
+![MongoDB Atlas connection verified](screenshots/03-terminal-connected.png)
+
+### Health endpoint check
+![Health endpoint check](screenshots/04-health-endpoint.png)
+
+### CRUD API & `400 Bad Request` error handling check
+![CRUD API and 400 Bad Request error handling check](screenshots/05-task2-api-verified.png)
+
+### Live Dashboard with summary cards and recent incidents
+![Live Dashboard](screenshots/06-frontend-dashboard.png)
+
+### Resources table with filters and CRUD actions
+![Resources table](screenshots/07-frontend-resources.png)
+
+### Incidents table linked to cloud resources
+![Incidents table](screenshots/08-frontend-incidents.png)
 
 ## Author
 **Ranjit Patil** — [GitHub](https://github.com/ranjitpatil7)
